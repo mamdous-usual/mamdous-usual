@@ -1,11 +1,11 @@
 <pre>
 mamdous@localhost:~$ whoami
 Mamdous Laskar
-CS undergraduate (BCA '28), Assam University
+CS undergraduate (BCA '29), Assam University
 Strengthening core CS fundamentals, data structures and algorithms. Building things along the way.
 
 Languages   : Python, Java, JavaScript, TypeScript
-Backend     : FastAPI, Django, SQLAlchemy, REST APIs, JWT
+Backend     : FastAPI, SQLAlchemy, REST APIs, JWT
 Frontend    : React
 Databases   : PostgreSQL
 Tools       : Linux, Docker, Git/GitHub, Postman, VS Code, PyCharm, IntelliJ IDEA
