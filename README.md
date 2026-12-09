@@ -4,16 +4,16 @@ Mamdous Laskar
 CS undergraduate (BCA '28), Assam University
 Strengthening core CS fundamentals, data structures and algorithms. Building things along the way.
 
-Languages   : Java, JavaScript, TypeScript, Python
-Backend     : Spring Boot, Spring Security, JPA/Hibernate, REST APIs, JWT, Maven
+Languages   : Python, Java, JavaScript, TypeScript
+Backend     : FastAPI, Django, SQLAlchemy, REST APIs, JWT
 Frontend    : React
-Databases   : PostgreSQL, MySQL, MongoDB
-Tools       : Linux, Git/GitHub, Postman, IntelliJ IDEA
+Databases   : PostgreSQL
+Tools       : Linux, Docker, Git/GitHub, Postman, VS Code, PyCharm, IntelliJ IDEA
 
 mamdous@localhost:~$ cat links.txt
 Portfolio   : <a href="https://mamdous.dev">mamdous.dev</a>
-LeetCode    : <a href="https://leetcode.com/u/mamdous/">leetcode.com/u/mamdous</a>
-GFG         : <a href="https://www.geeksforgeeks.org/profile/mamdous_usual">geeksforgeeks.org/profile/mamdous_usual</a>
+LinkedIn    : <a href="https://www.linkedin.com/in/mamdousahmedlaskar/">linkedin.com/in/mamdousahmedlaskar</a>
+X           : <a href="https://x.com/mamdouslaskar">x.com/mamdouslaskar</a>
 Email       : <a href="mailto:mamdouslaskar@protonmail.com">mamdouslaskar@protonmail.com</a>
 
 mamdous@localhost:~$
