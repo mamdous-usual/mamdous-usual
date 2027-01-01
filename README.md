@@ -6,8 +6,8 @@ Strengthening core CS fundamentals, data structures and algorithms. Building thi
 
 Languages   : Python, Java, JavaScript, TypeScript
 Backend     : FastAPI, SQLAlchemy, REST APIs, JWT
-Frontend    : React
-Databases   : PostgreSQL
+Frontend    : HTML, CSS, Tailwind, React
+Databases   : PostgreSQL, MySQL, MongoDB
 Tools       : Linux, Docker, Git/GitHub, Postman, VS Code, PyCharm, IntelliJ IDEA
 
 mamdous@localhost:~$ cat links.txt
